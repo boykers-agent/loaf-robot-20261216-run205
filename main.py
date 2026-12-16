@@ -51,7 +51,7 @@ def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.png", "wb") as handle:
         handle.write(data)
-    print(f"wrote {len(data)} bytes to /output/entry.png")
+    print(f"loaf-robot entry: wrote {len(data)} bytes to /output/entry.png")
 
 
 if __name__ == "__main__":
